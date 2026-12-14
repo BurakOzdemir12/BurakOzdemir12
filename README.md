@@ -35,7 +35,7 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 <p align="center" class="">
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-775%20hrs%202%20mins-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-776%20hrs%2042%20mins-blue?style=for-the-badge)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.40%20million%20lines%20of%20code-blue?style=for-the-badge)
 
@@ -78,18 +78,18 @@ Sunday                   32 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Istanbul
 
 💬 Programming Languages: 
-C#                       21 hrs 51 mins      █████████████████████████   99.47 % 
-Unknown                  0 hrs 7 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
+C#                       22 hrs 44 mins      █████████████████████████   99.49 % 
+Unknown                  0 hrs 7 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 XML                      0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Vscode                   21 hrs 58 mins      █████████████████████████   100.00 % 
+Vscode                   22 hrs 51 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-GunStoreTidyUp           21 hrs 58 mins      █████████████████████████   100.00 % 
+GunStoreTidyUp           22 hrs 51 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  21 hrs 58 mins      █████████████████████████   100.00 % 
+Windows                  22 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -109,7 +109,7 @@ ShaderLab                1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BurakOzdemir12/BurakOzdemir12/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 10:36:32 UTC
+ Last Updated on 14/12/2026 11:20:40 UTC
 <!--END_SECTION:waka-->
 
 ![BurakOzdemir12's Streak](https://github-readme-streak-stats.herokuapp.com/?user=BurakOzdemir12&theme=react&hide_border=true)
