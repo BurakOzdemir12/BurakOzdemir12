@@ -37,13 +37,13 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-778%20hrs%209%20mins-blue?style=for-the-badge)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.42%20million%20lines%20of%20code-blue?style=for-the-badge)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-11.43%20million%20lines%20of%20code-blue?style=for-the-badge)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.6 MB Used in GitHub's Storage 
  > 
-> 🏆 1,446 Contributions in the Year 2026
+> 🏆 1,450 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -54,21 +54,21 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                117 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
-🌆 Daytime                630 commits         ███████████░░░░░░░░░░░░░░   43.03 % 
-🌃 Evening                634 commits         ███████████░░░░░░░░░░░░░░   43.31 % 
-🌙 Night                  83 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
+🌞 Morning                117 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+🌆 Daytime                630 commits         ███████████░░░░░░░░░░░░░░   42.92 % 
+🌃 Evening                638 commits         ███████████░░░░░░░░░░░░░░   43.46 % 
+🌙 Night                  83 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   254 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
-Tuesday                  259 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
-Wednesday                231 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
-Thursday                 304 commits         █████░░░░░░░░░░░░░░░░░░░░   20.77 % 
-Friday                   265 commits         █████░░░░░░░░░░░░░░░░░░░░   18.10 % 
-Saturday                 119 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 % 
-Sunday                   32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+Monday                   254 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
+Tuesday                  263 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
+Wednesday                231 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+Thursday                 304 commits         █████░░░░░░░░░░░░░░░░░░░░   20.71 % 
+Friday                   265 commits         █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+Saturday                 119 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
+Sunday                   32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
 ```
 
 
@@ -78,17 +78,17 @@ Sunday                   32 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Istanbul
 
 💬 Programming Languages: 
-C#                       17 hrs 59 mins      █████████████████████████   99.36 % 
-Unknown                  0 hrs 7 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.64 % 
+C#                       14 hrs 15 mins      █████████████████████████   99.20 % 
+Unknown                  0 hrs 7 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
 
 🔥 Editors: 
-Vscode                   18 hrs 6 mins       █████████████████████████   100.00 % 
+Vscode                   14 hrs 22 mins      █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-GunStoreTidyUp           18 hrs 6 mins       █████████████████████████   100.00 % 
+GunStoreTidyUp           14 hrs 22 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  18 hrs 6 mins       █████████████████████████   100.00 % 
+Windows                  14 hrs 22 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -108,7 +108,7 @@ ShaderLab                1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BurakOzdemir12/BurakOzdemir12/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 17:23:48 UTC
+ Last Updated on 16/12/2026 10:29:36 UTC
 <!--END_SECTION:waka-->
 
 ![BurakOzdemir12's Streak](https://github-readme-streak-stats.herokuapp.com/?user=BurakOzdemir12&theme=react&hide_border=true)
