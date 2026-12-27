@@ -35,7 +35,7 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 <p align="center" class="">
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-790%20hrs%2045%20mins-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-792%20hrs%2052%20mins-blue?style=for-the-badge)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-15.62%20million%20lines%20of%20code-blue?style=for-the-badge)
 
@@ -43,7 +43,7 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 
 > 📦 1.6 MB Used in GitHub's Storage 
  > 
-> 🏆 1,542 Contributions in the Year 2026
+> 🏆 1,553 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -54,21 +54,21 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                117 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
-🌆 Daytime                645 commits         ██████████░░░░░░░░░░░░░░░   41.35 % 
-🌃 Evening                715 commits         ███████████░░░░░░░░░░░░░░   45.83 % 
-🌙 Night                  83 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
+🌞 Morning                117 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
+🌆 Daytime                649 commits         ██████████░░░░░░░░░░░░░░░   41.31 % 
+🌃 Evening                722 commits         ███████████░░░░░░░░░░░░░░   45.96 % 
+🌙 Night                  83 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   264 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.92 % 
-Tuesday                  272 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
-Wednesday                255 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
-Thursday                 328 commits         █████░░░░░░░░░░░░░░░░░░░░   21.03 % 
-Friday                   284 commits         █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-Saturday                 119 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
-Sunday                   38 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+Monday                   264 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
+Tuesday                  272 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+Wednesday                255 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.23 % 
+Thursday                 328 commits         █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
+Friday                   284 commits         █████░░░░░░░░░░░░░░░░░░░░   18.08 % 
+Saturday                 130 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.27 % 
+Sunday                   38 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
 ```
 
 
@@ -78,19 +78,19 @@ Sunday                   38 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Istanbul
 
 💬 Programming Languages: 
-C#                       8 hrs 22 mins       ███████████████████████░░   93.28 % 
-Unknown                  0 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+C#                       8 hrs 52 mins       ████████████████████░░░░░   79.95 % 
+Unknown                  2 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.05 % 
 Markdown                 0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Vscode                   8 hrs 10 mins       ███████████████████████░░   91.12 % 
-Antigravity-desktop      0 hrs 48 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
+Vscode                   8 hrs 11 mins       ██████████████████░░░░░░░   73.77 % 
+Antigravity-desktop      2 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   26.23 % 
 
 🐱‍💻 Projects: 
-GunStoreTidyUp           8 hrs 58 mins       █████████████████████████   100.00 % 
+GunStoreTidyUp           11 hrs 5 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  8 hrs 58 mins       █████████████████████████   100.00 % 
+Windows                  11 hrs 5 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -110,7 +110,7 @@ ShaderLab                1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BurakOzdemir12/BurakOzdemir12/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 03:40:46 UTC
+ Last Updated on 27/12/2026 03:11:31 UTC
 <!--END_SECTION:waka-->
 
 ![BurakOzdemir12's Streak](https://github-readme-streak-stats.herokuapp.com/?user=BurakOzdemir12&theme=react&hide_border=true)
