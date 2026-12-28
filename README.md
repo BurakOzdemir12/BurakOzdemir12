@@ -35,7 +35,7 @@ My portfolio games [itch.io](https://brk12.itch.io/)
 <p align="center" class="">
   
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-792%20hrs%2052%20mins-blue?style=for-the-badge)
+![Code Time](http://img.shields.io/badge/Code%20Time-792%20hrs%2032%20mins-blue?style=for-the-badge)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-15.62%20million%20lines%20of%20code-blue?style=for-the-badge)
 
@@ -78,19 +78,19 @@ Sunday                   38 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Istanbul
 
 💬 Programming Languages: 
-C#                       8 hrs 52 mins       ████████████████████░░░░░   79.95 % 
-Unknown                  2 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   20.05 % 
+C#                       8 hrs 41 mins       █████████████████████░░░░   82.38 % 
+Unknown                  1 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.62 % 
 Markdown                 0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Vscode                   8 hrs 11 mins       ██████████████████░░░░░░░   73.77 % 
-Antigravity-desktop      2 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   26.23 % 
+Vscode                   8 hrs 0 mins        ███████████████████░░░░░░   75.88 % 
+Antigravity-desktop      2 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   24.12 % 
 
 🐱‍💻 Projects: 
-GunStoreTidyUp           11 hrs 5 mins       █████████████████████████   100.00 % 
+GunStoreTidyUp           10 hrs 33 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  11 hrs 5 mins       █████████████████████████   100.00 % 
+Windows                  10 hrs 33 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -110,7 +110,7 @@ ShaderLab                1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BurakOzdemir12/BurakOzdemir12/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 03:11:31 UTC
+ Last Updated on 28/12/2026 03:43:59 UTC
 <!--END_SECTION:waka-->
 
 ![BurakOzdemir12's Streak](https://github-readme-streak-stats.herokuapp.com/?user=BurakOzdemir12&theme=react&hide_border=true)
