@@ -78,20 +78,20 @@ Sunday                   38 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Istanbul
 
 💬 Programming Languages: 
-C#                       6 hrs 29 mins       ███████████████████░░░░░░   77.37 % 
-Unknown                  1 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   22.56 % 
+C#                       6 hrs 8 mins        ███████████████████░░░░░░   76.40 % 
+Unknown                  1 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
 Json                     0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 Markdown                 0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Vscode                   5 hrs 32 mins       █████████████████░░░░░░░░   66.07 % 
-Antigravity-desktop      2 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   33.93 % 
+Vscode                   5 hrs 11 mins       ████████████████░░░░░░░░░   64.63 % 
+Antigravity-desktop      2 hrs 50 mins       █████████░░░░░░░░░░░░░░░░   35.37 % 
 
 🐱‍💻 Projects: 
-GunStoreTidyUp           8 hrs 22 mins       █████████████████████████   100.00 % 
+GunStoreTidyUp           8 hrs 2 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  8 hrs 22 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in C#** 
@@ -111,7 +111,7 @@ ShaderLab                1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/BurakOzdemir12/BurakOzdemir12/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:09:39 UTC
+ Last Updated on 30/12/2026 03:59:16 UTC
 <!--END_SECTION:waka-->
 
 ![BurakOzdemir12's Streak](https://github-readme-streak-stats.herokuapp.com/?user=BurakOzdemir12&theme=react&hide_border=true)
